@@ -1,0 +1,2548 @@
+.about-profile {
+  padding-top: 80px;
+  padding-bottom: 65px;
+}
+
+.about-profile .about-profile-copy {
+  margin-top: 30px;
+}
+
+.about-profile-copy p,
+.about-principles p {
+  margin-bottom: 3px;
+}
+
+.about-profile .about-content-left .about-counter-wrap {
+  margin-top: 65px;
+  align-items: end;
+}
+
+.about-profile .about-content-left .about-counter-wrap .counter-img {
+  height: 320px;
+}
+
+.about-profile .about-content-right .about-img-1 {
+  height: 420px;
+}
+
+.about-profile .about-wrap-2 {
+  align-items: end;
+}
+
+.about-principles .section-heading {
+  margin-bottom: 20px;
+}
+
+.about-principle+.about-principle {
+  margin-top: 36px;
+}
+
+@media(max-width: 991px) {
+  .about-profile {
+    padding-top: 50px;
+    padding-bottom: 45px;
+  }
+
+  .about-profile .about-content-left .about-counter-wrap {
+    margin-top: 24px;
+  }
+
+  .about-profile .about-content-right .about-img-1 {
+    height: 320px;
+  }
+}
+
+/* About page: use the site's gold, charcoal and rounded image language. */
+.about-profile {
+  position: relative;
+  background: #f8f8f6;
+}
+
+.about-profile .about-wrap-2 {
+  position: relative;
+  z-index: 1;
+}
+
+.about-profile .counter-img {
+  box-shadow: 0 16px 40px rgba(30, 30, 25, .08);
+}
+
+.about-profile .about-img-1 {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(30, 30, 25, .08);
+}
+
+.about-profile .about-img-1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #ffffff30;
+  pointer-events: none;
+}
+
+.about-profile-copy {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  padding: 32px 38px;
+  border-radius: 22px;
+  box-shadow: 0 6px 30px rgba(30, 30, 25, .035);
+}
+
+.about-copy-accent {
+  position: absolute;
+  left: 0;
+  top: 34px;
+  width: 4px;
+  height: 54px;
+  border-radius: 0 4px 4px 0;
+  background: var(--tl-color-theme-primary);
+}
+
+.about-profile-copy p:first-of-type {
+  font-family: var(--tl-ff-heading);
+  font-size: 24px;
+  line-height: 1.6;
+  color: var(--tl-color-heading-primary);
+  margin-bottom: 8px;
+}
+
+.about-profile-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.about-principles {
+  background: #fff;
+}
+
+.about-principles .row {
+  --bs-gutter-x: 36px;
+}
+
+.about-philosophy-column {
+  position: relative;
+  padding: 36px;
+  border-radius: 24px;
+  background: #f7f4ed;
+  background-image: radial-gradient(ellipse at top right, #c99f5720, transparent 65%);
+}
+
+.about-philosophy-column::before {
+  content: "01 / OUR APPROACH";
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8d6c37;
+  margin-bottom: 28px;
+}
+
+.about-philosophy-column .section-title {
+  margin-bottom: 12px;
+}
+
+.about-philosophy-column p:last-child {
+  margin-bottom: 0;
+}
+
+.about-principle {
+  position: relative;
+  background: #fafafa;
+  border-radius: 22px;
+  padding: 30px;
+  transition: background-color .25s ease, transform .25s ease;
+}
+
+.about-principle+.about-principle {
+  margin-top: 22px;
+}
+
+.about-principle .section-heading {
+  margin-bottom: 14px;
+  padding-right: 50px;
+}
+
+.about-principle-icon {
+  position: absolute;
+  right: 26px;
+  top: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: #f1e8d8;
+  color: #a78042;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.about-principle p {
+  margin-bottom: 0;
+}
+
+.about-principle:hover {
+  background: #f7f4ed;
+  transform: translateY(-3px);
+}
+
+@media(max-width: 991px) {
+  .about-profile-copy {
+    padding: 26px;
+  }
+
+  .about-profile-copy p:first-of-type {
+    font-size: 19px;
+  }
+
+  .about-philosophy-column {
+    padding: 28px;
+  }
+}
+
+@media(max-width: 575px) {
+  .about-profile-copy {
+    padding: 24px 20px;
+  }
+
+  .about-principles {
+    padding: 50px 12px;
+  }
+
+  .about-principle {
+    padding: 24px 20px;
+  }
+
+  .about-principle-icon {
+    top: 24px;
+    right: 20px;
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .about-principle {
+    transition: none;
+  }
+
+  .about-principle:hover {
+    transform: none;
+  }
+}
+
+@media(min-width: 993px) {
+  .about-profile .about-content-left .about-counter-wrap {
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 45px;
+  }
+
+  .about-profile .about-wrap-2 {
+    --bs-gutter-x: 24px;
+  }
+}
+
+@media(min-width: 993px) {
+  .about-profile .about-content-left .about-counter-wrap {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 85px;
+    max-width: none;
+  }
+
+  .about-profile .about-content-left .about-counter-wrap .counter-img {
+    max-width: none;
+    width: 100%;
+  }
+}
+
+/* Philosophy with a contrasting vision and mission panel. */
+.about-principles {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.about-principles .row {
+  --bs-gutter-x: 0;
+  gap: 48px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.about-principles .about-philosophy-column {
+  flex: 1;
+  width: auto;
+  padding: 12px 12px 12px 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.about-philosophy-column::before {
+  content: "OUR GUIDING PRINCIPLES";
+  margin-bottom: 18px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.about-philosophy-column .section-heading {
+  margin-bottom: 24px;
+}
+
+.about-philosophy-column p:first-of-type {
+  font-size: 21px;
+  line-height: 1.6;
+  color: var(--tl-color-heading-primary);
+  padding-left: 20px;
+  border-left: 3px solid var(--tl-color-theme-primary);
+  margin-bottom: 22px;
+}
+
+.about-principles .about-direction-column {
+  flex: 1;
+  width: auto;
+  padding: 12px 32px;
+  background: #1c1c1d;
+  border-radius: 24px;
+}
+
+.about-direction-column .about-principle {
+  background: transparent;
+  border-radius: 0;
+  padding: 28px 0;
+}
+
+.about-direction-column .about-principle+.about-principle {
+  margin-top: 0;
+  border-top: 1px solid #ffffff20;
+}
+
+.about-direction-column .about-principle .section-heading {
+  padding-right: 52px;
+  margin-bottom: 14px;
+}
+
+.about-direction-column .section-title {
+  color: #fff;
+  font-size: 30px;
+}
+
+.about-direction-column .about-principle p {
+  color: #d0d0d0;
+}
+
+.about-direction-column .about-principle-icon {
+  top: 28px;
+  right: 0;
+  color: var(--tl-color-theme-primary);
+  background: #ffffff0d;
+  border-radius: 12px;
+}
+
+.about-direction-column .about-principle:hover {
+  background: transparent;
+  transform: none;
+}
+
+@media(max-width: 991px) {
+  .about-principles .row {
+    flex-wrap: wrap;
+    gap: 28px;
+  }
+
+  .about-principles .about-philosophy-column,
+  .about-principles .about-direction-column {
+    flex: 0 0 100%;
+  }
+}
+
+@media(max-width: 575px) {
+  .about-principles {
+    padding: 45px 0;
+  }
+
+  .about-principles .about-direction-column {
+    padding: 6px 22px;
+  }
+
+  .about-direction-column .section-title {
+    font-size: 28px;
+  }
+
+  .about-philosophy-column p:first-of-type {
+    font-size: 19px;
+  }
+}
+
+/* Editorial image and restrained gold details for the principles section. */
+.about-principles {
+  background: #f8f7f4;
+  padding: 75px 0;
+}
+
+.about-principles .row {
+  align-items: stretch;
+  gap: 32px;
+}
+
+.about-principles .about-philosophy-column {
+  position: relative;
+  background: #fff;
+  padding: 0 30px 28px;
+  border-radius: 24px;
+  box-shadow: 0 10px 35px #30251006;
+  overflow: hidden;
+}
+
+.about-philosophy-column::before {
+  display: none;
+}
+
+.about-philosophy-photo {
+  position: relative;
+  height: 200px;
+  margin: 0 -30px 26px;
+  overflow: hidden;
+}
+
+.about-philosophy-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 25%, #101010b8);
+  pointer-events: none;
+}
+
+.about-philosophy-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.about-philosophy-photo span {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  right: 20px;
+  z-index: 1;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: .5px;
+}
+
+.about-philosophy-column:hover .about-philosophy-photo img {
+  transform: scale(1.025);
+}
+
+.about-philosophy-column .section-heading {
+  margin-bottom: 16px;
+}
+
+.about-philosophy-column p:first-of-type {
+  font-size: 18px;
+  line-height: 1.65;
+  padding-left: 16px;
+  margin-bottom: 16px;
+}
+
+.about-principles .about-direction-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.about-direction-column .about-principle {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding: 36px;
+  background: #202020;
+  border-radius: 24px;
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.about-direction-column .about-principle+.about-principle {
+  border: 0;
+  background: #eee7d9;
+}
+
+.about-direction-column .about-principle::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid #c99f5726;
+  border-radius: 50%;
+  right: -75px;
+  bottom: -90px;
+  pointer-events: none;
+}
+
+.about-direction-column .about-principle::before {
+  content: "01 / LOOKING AHEAD";
+  display: block;
+  color: #d3ae70;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.about-direction-column .about-principle+.about-principle::before {
+  content: "02 / CREATING VALUE";
+  color: #806132;
+}
+
+.about-direction-column .about-principle .section-heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 16px;
+  padding-right: 0;
+}
+
+.about-direction-column .section-title {
+  font-size: 34px;
+}
+
+.about-direction-column .about-principle+.about-principle .section-title {
+  color: #202020;
+}
+
+.about-direction-column .about-principle+.about-principle .section-title span {
+  color: #926e35;
+}
+
+.about-direction-column .about-principle+.about-principle p {
+  color: #514b42;
+}
+
+.about-direction-column .about-principle-icon {
+  top: 24px;
+  right: 26px;
+  width: 38px;
+  height: 38px;
+  background: #ffffff0d;
+}
+
+.about-direction-column .about-principle+.about-principle .about-principle-icon {
+  color: #926e35;
+  background: #fff8;
+}
+
+.about-direction-column .about-principle:hover {
+  background: #202020;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px #3025100c;
+}
+
+.about-direction-column .about-principle+.about-principle:hover {
+  background: #eee7d9;
+}
+
+@media(max-width: 575px) {
+  .about-principles {
+    padding: 45px 0;
+  }
+
+  .about-principles .about-philosophy-column {
+    padding: 0 22px 24px;
+  }
+
+  .about-philosophy-photo {
+    margin: 0 -22px 22px;
+    height: 180px;
+  }
+
+  .about-philosophy-photo span {
+    left: 22px;
+  }
+
+  .about-direction-column .about-principle {
+    padding: 28px 24px;
+  }
+
+  .about-direction-column .section-title {
+    font-size: 30px;
+  }
+
+  .about-direction-column .about-principle-icon {
+    top: 20px;
+    right: 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .about-philosophy-photo img {
+    transition: none;
+  }
+
+  .about-philosophy-column:hover .about-philosophy-photo img,
+  .about-direction-column .about-principle:hover {
+    transform: none;
+  }
+}
+
+/* Image-led principles layout. */
+.about-values {
+  padding: 75px 0;
+  background: #fff;
+}
+
+.about-values-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.3fr);
+  gap: 65px;
+  align-items: stretch;
+}
+
+.about-values-visual {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #242424;
+}
+
+.about-values-visual>img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-values-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #14141405 25%, #141414e8);
+}
+
+.about-values-caption {
+  position: absolute;
+  z-index: 1;
+  bottom: 38px;
+  left: 34px;
+  right: 30px;
+}
+
+.about-values-caption>span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #ecd5ad;
+  margin-bottom: 18px;
+}
+
+.about-values-caption h2 {
+  color: #fff;
+  font-size: clamp(32px, 3.2vw, 48px);
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 400;
+}
+
+.about-values-caption em {
+  color: #d1aa67;
+  font-style: normal;
+}
+
+.about-values-content {
+  padding: 4px 0;
+}
+
+.about-value-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid #e8e4dd;
+}
+
+.about-value-row:first-child {
+  padding-top: 0;
+}
+
+.about-value-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.about-value-index {
+  font-family: var(--tl-ff-heading);
+  color: #b58a46;
+  font-size: 16px;
+  padding-top: 10px;
+}
+
+.about-value-row h2 {
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 400;
+  margin: 0 0 16px;
+}
+
+.about-value-row h2 span {
+  color: var(--tl-color-theme-primary);
+}
+
+.about-value-row p {
+  margin-bottom: 12px;
+}
+
+.about-value-row p:last-child {
+  margin-bottom: 0;
+}
+
+@media(max-width: 991px) {
+  .about-values-layout {
+    gap: 32px;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  }
+
+  .about-value-row {
+    gap: 10px;
+    grid-template-columns: 30px minmax(0, 1fr);
+  }
+
+  .about-value-row h2 {
+    font-size: 30px;
+  }
+}
+
+@media(max-width: 767px) {
+  .about-values {
+    padding: 45px 0;
+  }
+
+  .about-values-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-values-visual {
+    min-height: 360px;
+  }
+
+  .about-values-caption {
+    bottom: 28px;
+    left: 26px;
+  }
+
+  .about-value-row h2 {
+    font-size: 28px;
+  }
+}
+
+/* Open philosophy statement with two balanced direction panels. */
+.about-beliefs {
+  padding: 70px 0;
+  background: #fff;
+}
+
+.belief-philosophy {
+  display: grid;
+  grid-template-columns: .8fr 1.4fr;
+  gap: 65px;
+  padding-bottom: 40px;
+}
+
+.belief-eyebrow {
+  display: block;
+  color: #8b6b37;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.about-beliefs h2 {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-beliefs h2 span {
+  color: var(--tl-color-theme-primary);
+}
+
+.belief-line {
+  display: block;
+  width: 65px;
+  height: 3px;
+  margin-top: 28px;
+  background: var(--tl-color-theme-primary);
+}
+
+.belief-copy p {
+  margin-bottom: 14px;
+}
+
+.belief-copy p:first-child {
+  color: #222;
+  font-family: var(--tl-ff-heading);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.belief-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.belief-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.belief-panel {
+  position: relative;
+  padding: 34px 38px;
+  border-radius: 20px;
+  background: #f5f5f3;
+  overflow: hidden;
+  transition: transform .25s ease;
+}
+
+.belief-panel::after {
+  content: "";
+  position: absolute;
+  left: 38px;
+  bottom: 0;
+  width: 50px;
+  height: 3px;
+  background: var(--tl-color-theme-primary);
+  transition: width .25s ease;
+}
+
+.belief-mission {
+  background: #f5f0e6;
+}
+
+.belief-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  color: #a77d3d;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.belief-panel h2 {
+  font-size: 32px;
+  margin-bottom: 14px;
+}
+
+.belief-panel p {
+  margin: 0;
+  max-width: 620px;
+}
+
+.belief-panel:hover {
+  transform: translateY(-3px);
+}
+
+.belief-panel:hover::after {
+  width: 95px;
+}
+
+@media(max-width: 991px) {
+  .belief-philosophy {
+    gap: 30px;
+  }
+}
+
+@media(max-width: 767px) {
+  .about-beliefs {
+    padding: 45px 0;
+  }
+
+  .belief-philosophy,
+  .belief-panels {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .belief-line {
+    margin-top: 18px;
+  }
+
+  .about-beliefs h2 {
+    font-size: 30px;
+  }
+
+  .belief-panel {
+    padding: 28px 24px;
+  }
+
+  .belief-panel::after {
+    left: 24px;
+  }
+
+  .belief-copy p:first-child {
+    font-size: 19px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+  .belief-panel,
+  .belief-panel::after {
+    transition: none;
+  }
+
+  .belief-panel:hover {
+    transform: none;
+  }
+}
+
+/* Three consistent foundation cards. */
+.about-pillars {
+  background: #fff;
+  padding: 70px 0;
+}
+
+.about-pillars-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.about-pillar {
+  position: relative;
+  padding: 30px;
+  border-radius: 22px;
+  background: #f7f7f5;
+  overflow: hidden;
+  transition: background-color .25s ease, transform .25s ease;
+}
+
+.about-pillar::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  right: 30px;
+  height: 3px;
+  background: var(--tl-color-theme-primary);
+  opacity: .6;
+}
+
+.pillar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.pillar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: #eee5d5;
+  color: #a47b39;
+  font-size: 22px;
+}
+
+.pillar-number {
+  color: #d1c6b2;
+  font-family: var(--tl-ff-heading);
+  font-size: 36px;
+  line-height: 1;
+}
+
+.about-pillar h3 {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.about-pillar h3 span {
+  color: var(--tl-color-theme-primary);
+}
+
+.about-pillar p {
+  margin-bottom: 14px;
+}
+
+.about-pillar p:last-child {
+  margin-bottom: 0;
+}
+
+.about-pillar:hover {
+  transform: translateY(-4px);
+  background: #f5f0e6;
+}
+
+@media(max-width: 991px) {
+  .about-pillars-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-pillar:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media(max-width: 767px) {
+  .about-pillars {
+    padding: 45px 0;
+  }
+
+  .about-pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-pillar {
+    padding: 26px;
+  }
+
+  .about-pillar h3 {
+    font-size: 28px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .about-pillar {
+    transition: none;
+  }
+
+  .about-pillar:hover {
+    transform: none;
+  }
+}
+
+.about-outlook {
+  padding: 75px 0;
+  background: #fff;
+}
+
+.outlook-top {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.outlook-philosophy .section-heading {
+  margin-bottom: 24px;
+}
+
+.outlook-philosophy p {
+  margin-bottom: 8px;
+}
+
+.outlook-philosophy p:last-child {
+  margin-bottom: 0;
+}
+
+.outlook-philosophy .outlook-lead {
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #292929;
+  padding-left: 20px;
+  border-left: 3px solid var(--tl-color-theme-primary);
+  margin-bottom: 15px;
+}
+
+.outlook-image {
+  position: relative;
+  min-height: 390px;
+  border-radius: 24px 80px 24px 24px;
+  overflow: hidden;
+}
+
+.outlook-image>img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.outlook-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 45%, #141414b8);
+}
+
+.outlook-image-label {
+  position: absolute;
+  bottom: 28px;
+  left: 30px;
+  z-index: 1;
+  font-size: 15px;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.outlook-image-label strong {
+  font-family: var(--tl-ff-heading);
+  font-weight: 400;
+  font-size: 30px;
+  color: #edd3a5;
+}
+
+.outlook-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  margin-top: 45px;
+  padding-top: 32px;
+  border-top: 1px solid #e8e4dc;
+}
+
+.outlook-statement {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.outlook-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  background: #f6f0e6;
+  color: #a47b39;
+  border-radius: 50%;
+  font-size: 22px;
+  transition: background-color .25s ease, color .25s ease;
+}
+
+.outlook-statement h3 {
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 5px;
+}
+
+.outlook-statement h3 span {
+  color: var(--tl-color-theme-primary);
+}
+
+.outlook-statement p {
+  margin: 0;
+}
+
+.outlook-statement:hover .outlook-icon {
+  background: var(--tl-color-theme-primary);
+  color: #fff;
+}
+
+@media(max-width: 991px) {
+  .outlook-top {
+    gap: 30px;
+  }
+
+  .outlook-bottom {
+    gap: 28px;
+  }
+
+  .outlook-statement {
+    gap: 16px;
+  }
+}
+
+@media(max-width: 767px) {
+  .about-outlook {
+    padding: 45px 0;
+  }
+
+  .outlook-top,
+  .outlook-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .outlook-image {
+    min-height: 300px;
+  }
+
+  .outlook-philosophy .outlook-lead {
+    font-size: 20px;
+  }
+
+  .outlook-bottom {
+    margin-top: 30px;
+    padding-top: 26px;
+  }
+
+  .outlook-statement h3 {
+    font-size: 28px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .outlook-icon {
+    transition: none;
+  }
+}
+
+/* Six stages of development. */
+.development-approach {
+  padding: 75px 0;
+  background: #f7f7f5;
+}
+
+.development-approach .section-heading p {
+  margin-top: 18px;
+}
+
+.development-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.development-step {
+  position: relative;
+  padding: 28px;
+  border-radius: 20px;
+  background: #fff;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.development-step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  background: #f6f0e5;
+  color: #aa803f;
+  font-family: var(--tl-ff-heading);
+  font-size: 19px;
+}
+
+.development-step h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.development-step p {
+  margin: 0;
+}
+
+.development-step:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #30251008;
+}
+
+/* Client groups. */
+.about-clients {
+  padding: 75px 0;
+  background: #fff;
+}
+
+.clients-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.clients-intro>p {
+  max-width: 550px;
+  margin: 0;
+}
+
+.client-groups {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.client-group {
+  background: #faf9f6;
+  border-radius: 20px;
+  padding: 28px 24px;
+  border-bottom: 3px solid transparent;
+  transition: border-color .25s ease, background-color .25s ease;
+}
+
+.client-group-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  color: #ab803e;
+  background: #f0e7d7;
+  font-size: 20px;
+}
+
+.client-group h3 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 14px;
+}
+
+.client-group p {
+  margin: 0;
+}
+
+.client-group:hover {
+  border-bottom-color: var(--tl-color-theme-primary);
+  background: #f7f3eb;
+}
+
+@media(max-width: 991px) {
+
+  .development-steps,
+  .client-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clients-intro {
+    gap: 30px;
+  }
+}
+
+@media(max-width: 767px) {
+
+  .development-approach,
+  .about-clients {
+    padding: 45px 0;
+  }
+
+  .clients-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .development-steps,
+  .client-groups {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .development-step,
+  .client-group {
+    padding: 24px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+  .development-step,
+  .client-group {
+    transition: none;
+  }
+
+  .development-step:hover {
+    transform: none;
+  }
+}
+
+/* Connected process with architectural line details. */
+.development-approach {
+  background: #f7f6f2;
+  padding: 80px 0;
+}
+
+.development-steps {
+  gap: 0;
+  counter-reset: process;
+}
+
+.development-step {
+  border-radius: 0;
+  padding: 30px 34px 34px;
+  background: transparent;
+  border-top: 1px solid #dcd4c5;
+}
+
+.development-step:nth-child(3n+2),
+.development-step:nth-child(3n+3) {
+  border-left: 1px solid #e2ddd3;
+}
+
+.development-step-number {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  background: #fff;
+  border: 1px solid #d8c39e;
+  color: #a47a36;
+  box-shadow: 0 5px 14px #80613208;
+  margin-bottom: 24px;
+  transition: background-color .25s ease, color .25s ease;
+}
+
+.development-step-number::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -31px;
+  height: 30px;
+  width: 1px;
+  background: #c5a56c;
+}
+
+.development-step h3 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.development-step:hover {
+  background: #fff9;
+  transform: none;
+  box-shadow: none;
+}
+
+.development-step:hover .development-step-number {
+  background: var(--tl-color-theme-primary);
+  color: #fff;
+}
+
+/* Contrasting client section. */
+.about-clients {
+  background: #1d1d1e;
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-clients::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  right: -260px;
+  top: -300px;
+  border: 1px solid #c99f5725;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about-clients .section-heading .sub-heading {
+  color: #eee;
+  border-color: #ffffff25;
+}
+
+.about-clients .section-heading .section-title {
+  color: #fff;
+}
+
+.clients-intro {
+  position: relative;
+  margin-bottom: 44px;
+}
+
+.clients-intro>p {
+  color: #c5c5c5;
+  padding-left: 24px;
+  border-left: 2px solid var(--tl-color-theme-primary);
+}
+
+.client-groups {
+  position: relative;
+  gap: 20px;
+}
+
+.client-group {
+  position: relative;
+  padding: 30px 26px;
+  background: #ffffff05;
+  border: 1px solid #ffffff16;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: background-color .25s ease, border-color .25s ease, transform .25s ease;
+}
+
+.client-group::after {
+  content: "";
+  position: absolute;
+  left: 26px;
+  bottom: 0;
+  width: 38px;
+  height: 3px;
+  background: var(--tl-color-theme-primary);
+  transition: width .25s ease;
+}
+
+.client-group-icon {
+  background: #c99f5718;
+  color: #d4af71;
+  border-radius: 50%;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 24px;
+}
+
+.client-group h3 {
+  color: #fff;
+  font-weight: 400;
+  font-size: 23px;
+}
+
+.client-group p {
+  color: #bebebe;
+}
+
+.client-group:hover {
+  background: #ffffff0a;
+  border-color: #c99f5770;
+  transform: translateY(-4px);
+}
+
+.client-group:hover::after {
+  width: 75px;
+}
+
+@media(max-width: 991px) {
+  .development-step:nth-child(n) {
+    border-left: 0;
+  }
+
+  .development-step:nth-child(even) {
+    border-left: 1px solid #e2ddd3;
+  }
+}
+
+@media(max-width: 767px) {
+
+  .development-approach,
+  .about-clients {
+    padding: 50px 0;
+  }
+
+  .development-step:nth-child(n) {
+    border-left: 0;
+    padding: 28px 16px;
+  }
+
+  .development-steps {
+    gap: 0;
+  }
+
+  .development-step-number::before {
+    top: -29px;
+    height: 28px;
+  }
+
+  .client-group {
+    padding: 26px;
+  }
+
+  .clients-intro {
+    margin-bottom: 28px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+  .development-step-number,
+  .client-group::after {
+    transition: none;
+  }
+
+  .client-group:hover {
+    transform: none;
+  }
+}
+
+/* Light image-backed client cards. */
+.about-clients {
+  background: #fbfaf7;
+}
+
+.about-clients::before {
+  border-color: #c99f5718;
+}
+
+.about-clients .section-heading .sub-heading {
+  color: var(--tl-color-heading-primary);
+  border-color: #dedbd4;
+}
+
+.about-clients .section-heading .section-title {
+  color: var(--tl-color-heading-primary);
+}
+
+.clients-intro>p {
+  color: var(--tl-color-text-body);
+}
+
+.client-group {
+  isolation: isolate;
+  min-height: 310px;
+  background-color: #fff;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #e6e1d7;
+  box-shadow: 0 6px 24px #30251006;
+}
+
+.client-group:nth-child(1) {
+  background-image: url('../image/pro/p12.png');
+}
+
+.client-group:nth-child(2) {
+  background-image: url('../image/gallery/g17.png');
+}
+
+.client-group:nth-child(3) {
+  background-image: url('../image/pro/p13.png');
+}
+
+.client-group:nth-child(4) {
+  background-image: url('../image/about/a11.png');
+}
+
+.client-group::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, .96));
+  transition: background-color .25s ease;
+}
+
+.client-group-icon {
+  background: #fff;
+  color: #a47b3b;
+  box-shadow: 0 3px 14px #3025100a;
+}
+
+.client-group h3 {
+  color: var(--tl-color-heading-primary);
+}
+
+.client-group p {
+  color: #515151;
+}
+
+.client-group:hover {
+  background-color: #fff;
+  border-color: #c99f5790;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #3025100c;
+}
+
+.client-group:hover::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .84), rgba(255, 255, 255, .96));
+}
+
+@media(max-width: 767px) {
+  .client-group {
+    min-height: 260px;
+  }
+}
+
+/* Match the About page's light, rounded visual language. */
+.development-approach {
+  background: #f8f8f6;
+  padding: 65px 0;
+}
+
+.development-steps {
+  gap: 22px;
+}
+
+.development-step:nth-child(n) {
+  padding: 26px;
+  background: #fff;
+  border: 0;
+  border-radius: 22px;
+  box-shadow: 0 6px 24px rgba(30, 30, 25, .025);
+}
+
+.development-step-number {
+  width: 46px;
+  height: 46px;
+  background: #f4edde;
+  border: 0;
+  box-shadow: none;
+  border-radius: 14px;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.development-step-number::before {
+  display: none;
+}
+
+.development-step h3 {
+  font-size: 24px;
+}
+
+.development-step p {
+  font-size: var(--tl-fs-p);
+  line-height: 28px;
+}
+
+.development-step:hover {
+  background: #fff;
+  box-shadow: 0 10px 26px rgba(30, 30, 25, .05);
+}
+
+.about-clients {
+  padding: 65px 0;
+  background: #fff;
+}
+
+.about-clients::before {
+  display: none;
+}
+
+.clients-intro {
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.clients-intro>p {
+  padding-left: 0;
+  border-left: 0;
+  color: var(--tl-color-text-body);
+}
+
+.client-groups {
+  gap: 22px;
+}
+
+.client-group {
+  min-height: 0;
+  padding: 26px;
+  border: 0;
+  border-radius: 22px;
+  box-shadow: none;
+  background-color: #f8f8f6;
+}
+
+.client-group::before {
+  background: rgba(248, 248, 246, .94);
+}
+
+.client-group::after {
+  display: none;
+}
+
+.client-group-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #f0e7d7;
+  box-shadow: none;
+  color: #a47b3b;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.client-group h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.client-group p {
+  font-size: var(--tl-fs-p);
+  line-height: 28px;
+  color: var(--tl-color-text-body);
+}
+
+.client-group:hover {
+  background-color: #f8f8f6;
+  border: 0;
+  transform: none;
+  box-shadow: 0 10px 26px rgba(30, 30, 25, .05);
+}
+
+.client-group:hover::before {
+  background: rgba(248, 248, 246, .91);
+}
+
+@media(max-width: 767px) {
+
+  .development-approach,
+  .about-clients {
+    padding: 45px 0;
+  }
+
+  .development-step:nth-child(n),
+  .client-group {
+    padding: 24px;
+  }
+
+  .clients-intro {
+    gap: 5px;
+  }
+}
+
+/* Development approach as a two-column numbered timeline. */
+.development-approach {
+  background: #f8f8f6;
+}
+
+.development-steps {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 50px;
+}
+
+.development-step:nth-child(n) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  column-gap: 22px;
+  align-content: start;
+  padding: 25px 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+}
+
+.development-step:nth-child(n)::after {
+  content: "";
+  position: absolute;
+  top: 76px;
+  bottom: -25px;
+  left: 25px;
+  width: 1px;
+  background: #dfd5c4;
+}
+
+.development-step:nth-last-child(-n+2)::after {
+  display: none;
+}
+
+.development-step-number {
+  position: relative;
+  z-index: 1;
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #d5bd96;
+  color: #a57d3c;
+  font-size: 18px;
+}
+
+.development-step h3 {
+  grid-column: 2;
+  margin: 1px 0 4px;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.development-step p {
+  grid-column: 2;
+  margin: 0;
+}
+
+.development-step:hover {
+  background: transparent;
+  box-shadow: none;
+}
+
+.development-step:hover .development-step-number {
+  background: var(--tl-color-theme-primary);
+  color: #fff;
+}
+
+@media(max-width: 767px) {
+  .development-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .development-step:nth-child(n) {
+    padding: 20px 0;
+    column-gap: 18px;
+  }
+
+  .development-step:nth-child(n)::after {
+    display: block;
+    top: 71px;
+    bottom: -20px;
+  }
+
+  .development-step:last-child::after {
+    display: none;
+  }
+
+  .development-step h3 {
+    font-size: 22px;
+  }
+}
+
+.development-insights {
+  padding: 65px 0;
+  background: #f8f8f6;
+}
+
+.insights-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.4fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.insights-intro .section-heading {
+  margin-bottom: 22px;
+}
+
+.insights-intro p {
+  margin: 0;
+}
+
+.insight-topics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.insight-topics li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--tl-color-heading-primary);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.insight-topic-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #a37b3c;
+  background: #f5efE4;
+  font-size: 13px;
+}
+
+@media(max-width: 991px) {
+  .insights-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media(max-width: 575px) {
+  .development-insights {
+    padding: 45px 0;
+  }
+
+  .insight-topics {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.development-insights .insights-layout {
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.development-insights .insights-intro {
+  text-align: center;
+}
+
+.development-insights .insights-intro .section-heading {
+  align-items: center;
+}
+
+.development-insights .insights-intro p {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.insight-topics li {
+  transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;
+}
+
+.insight-topic-mark {
+  transition: background-color .25s ease, color .25s ease;
+}
+
+.insight-topic-mark i {
+  transition: transform .25s ease;
+}
+
+.insight-topics li:hover {
+  transform: translateY(-4px);
+  background: #fcf8f0;
+  box-shadow: 0 8px 24px rgba(65, 45, 15, .07);
+}
+
+.insight-topics li:hover .insight-topic-mark {
+  background: var(--tl-color-theme-primary);
+  color: #fff;
+}
+
+.insight-topics li:hover .insight-topic-mark i {
+  transform: translate(2px, -2px);
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+  .insight-topics li,
+  .insight-topic-mark,
+  .insight-topic-mark i {
+    transition: none;
+  }
+
+  .insight-topics li:hover,
+  .insight-topics li:hover .insight-topic-mark i {
+    transform: none;
+  }
+}
+
+.development-insights .insight-topic-mark {
+  width: 42px;
+  height: 42px;
+  font-size: 21px;
+}
+
+.development-insights .insight-topics li {
+  align-items: center;
+}
+
+.development-approach {
+  background-color: #f8f8f6;
+  background-image: linear-gradient(rgba(248, 248, 246, .93), rgba(248, 248, 246, .95)), url('../image/about/a6.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.development-insights {
+  background-color: #f8f8f6;
+  background-image: linear-gradient(rgba(248, 248, 246, .93), rgba(248, 248, 246, .95)), url('../image/about/a7.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* About page responsive sizing. */
+.about-page .section-heading .section-title {
+  line-height: 1.2;
+}
+
+.about-page .about-profile-copy,
+.about-page .outlook-top>*,
+.about-page .outlook-statement>div,
+.about-page .clients-intro>*,
+.about-page .client-group,
+.about-page .development-step,
+.about-page .insight-topics li {
+  min-width: 0;
+}
+
+.about-page .client-group p,
+.about-page .development-step p,
+.about-page .insight-topics li {
+  overflow-wrap: anywhere;
+}
+
+.about-page .client-group h3,
+.about-page .development-step h3 {
+  font-size: clamp(22px, 2vw, 26px);
+  font-weight: 400;
+}
+
+@media(min-width:993px) and (max-width:1399px) {
+  .about-page .header-contact {
+    display: none !important;
+  }
+
+  .about-page .header .primary-header-inner .header-left-wrap {
+    column-gap: 20px;
+  }
+
+  .about-page .header .header-logo img {
+    max-width: 135px;
+  }
+
+  .about-page .header .header-menu-wrap ul li {
+    margin-right: 14px;
+  }
+
+  .about-page .header .header-menu-wrap ul li a {
+    font-size: 13px;
+  }
+
+  .about-page .header .header-btn {
+    padding: 16px 20px;
+    white-space: nowrap;
+  }
+}
+
+@media(max-width:1199px) {
+  .about-page .client-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap {
+    gap: 28px;
+  }
+
+  .about-page .development-steps {
+    column-gap: 30px;
+  }
+}
+
+@media(max-width:991px) {
+  .about-page .about-profile .about-wrap-2 {
+    row-gap: 24px;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap {
+    grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+    gap: 24px;
+    max-width: none;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap .counter-img {
+    height: 300px;
+    max-width: none;
+    width: 100%;
+  }
+
+  .about-page .about-profile .about-content-right .about-img-1 {
+    height: 340px;
+  }
+
+  .about-page .outlook-top {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-page .outlook-image {
+    min-height: 340px;
+  }
+
+  .about-page .insight-topics {
+    gap: 14px;
+  }
+}
+
+@media(max-width:767px) {
+
+  .about-page .about-profile,
+  .about-page .about-outlook,
+  .about-page .development-approach,
+  .about-page .about-clients,
+  .about-page .development-insights {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .about-page section>.container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-page .about-profile-copy {
+    padding: 24px;
+  }
+
+  .about-page .about-profile-copy p:first-of-type {
+    font-size: 18px;
+  }
+
+  .about-page .outlook-bottom,
+  .about-page .clients-intro,
+  .about-page .development-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .outlook-bottom {
+    gap: 26px;
+  }
+
+  .about-page .client-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .about-page .client-group {
+    padding: 22px;
+  }
+
+  .about-page .client-group p,
+  .about-page .development-step p,
+  .about-page .outlook-statement p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .about-page .insight-topics {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .insight-topics li {
+    font-size: 15px;
+    padding: 18px;
+  }
+
+  .about-page .page-header .title {
+    font-size: clamp(32px, 6vw, 44px);
+  }
+
+  .about-page .page-header .sub-title {
+    font-size: 13px;
+  }
+}
+
+@media(max-width:480px) {
+  .about-page .client-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap .counter-img {
+    height: 260px;
+  }
+
+  .about-page .about-profile .about-content-right .about-img-1 {
+    height: 280px;
+  }
+
+  .about-page .outlook-image {
+    min-height: 280px;
+    border-radius: 20px;
+  }
+
+  .about-page .outlook-image-label {
+    left: 22px;
+    bottom: 22px;
+  }
+
+  .about-page .outlook-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+  }
+
+  .about-page .outlook-statement {
+    gap: 14px;
+  }
+
+  .about-page .outlook-statement h3 {
+    font-size: 25px;
+  }
+
+  .about-page .development-step:nth-child(n) {
+    grid-template-columns: 44px minmax(0, 1fr);
+    column-gap: 14px;
+  }
+
+  .about-page .development-step-number {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .about-page .development-step:nth-child(n)::after {
+    left: 21px;
+    top: 64px;
+  }
+
+  .about-page .development-step:last-child::after {
+    display: none;
+  }
+
+  .about-page .development-insights .insight-topic-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 17px;
+  }
+}
+
+/* Consistent badge, title and supporting-copy spacing. */
+.about-page .section-heading {
+  gap: 0;
+  margin-bottom: 24px;
+}
+
+.about-page .section-heading .sub-heading {
+  margin: 0 0 5px;
+}
+
+.about-page .section-heading .section-title {
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: 0;
+  padding-bottom: 2px;
+}
+
+.about-page .section-heading .section-title span {
+  word-spacing: normal;
+}
+
+.about-page .section-heading>p {
+  margin: 2px 0 0;
+}
+
+.about-page .outlook-philosophy .section-heading {
+  margin-bottom: 14px;
+}
+
+.about-page .clients-intro .section-heading {
+  margin-bottom: 0;
+}
+
+.about-page .development-insights .insights-intro .section-heading {
+  margin-bottom: 5px;
+}
+
+.about-page .about-profile .about-content-left .about-counter-wrap {
+  margin-top: 30px;
+}
+
+@media(max-width:767px) {
+  .about-page .section-heading {
+    margin-bottom: 20px;
+  }
+
+  .about-page .section-heading .sub-heading {
+    margin-bottom: 12px;
+  }
+
+  .about-page .section-heading>p {
+    margin-top: 6px;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap {
+    margin-top: 22px;
+  }
+}
+
+
+/* Client cards: compact text with consistent paragraph alignment. */
+.about-page .client-group {
+  display: grid;
+  grid-template-rows: 46px minmax(50px, auto) 1fr;
+  align-content: start;
+  row-gap: 5px;
+  padding: 26px;
+}
+
+.about-page .client-group-icon {
+  margin: 0;
+}
+
+.about-page .client-group h3 {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 400;
+  margin: 0;
+  align-self: end;
+}
+
+.about-page .client-group p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: left;
+}
+
+@media(max-width:767px) {
+  .about-page .client-group {
+    padding: 22px;
+    row-gap: 16px;
+  }
+
+  .about-page .client-group h3 {
+    font-size: 21px;
+  }
+}
+
+@media(max-width:480px) {
+  .about-page .client-group {
+    grid-template-rows: 46px auto 1fr;
+  }
+}
+
+/* Compact Development Insights cards. */
+.about-page .development-insights .insight-topics li {
+  padding: 12px 18px;
+  gap: 12px;
+  border-radius: 14px;
+}
+
+.about-page .development-insights .insight-topic-mark {
+  width: 34px;
+  height: 34px;
+  font-size: 17px;
+}
+
+.about-page .development-insights .insight-topics {
+  gap: 12px;
+}
+
+@media(max-width:480px) {
+  .about-page .development-insights .insight-topics li {
+    padding: 12px 14px;
+  }
+}
+
+/* Mobile corrections for heading wraps, copy and experience spacing. */
+@media(max-width:767px) {
+  .about-page .clients-intro .section-title {
+    font-size: clamp(21px, 6.5vw, 30px);
+    line-height: 1.3;
+    letter-spacing: -.3px;
+    overflow: visible;
+  }
+
+  .about-page .clients-intro .section-title br {
+    display: block;
+  }
+
+  .about-page .clients-intro .section-title span {
+    display: block;
+  }
+
+  .about-page .about-profile-copy p,
+  .about-page .outlook-philosophy p {
+    text-align: justify;
+    text-align-last: left;
+    hyphens: auto;
+  }
+
+  .about-page .outlook-image-label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    left: 22px;
+    right: 22px;
+    bottom: 24px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .about-page .outlook-image-label br {
+    display: none;
+  }
+
+  .about-page .outlook-image-label strong {
+    display: block;
+    font-size: 27px;
+    line-height: 1.25;
+  }
+
+  .about-page .about-profile .about-content-left>.section-heading {
+    margin-bottom: 10px;
+  }
+
+  .about-page .about-profile .about-content-left .about-counter-wrap {
+    margin-top: 8px;
+  }
+
+  .about-page .about-profile .counter-content,
+  .about-page .about-profile .counter-content .title {
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+/* Keep the existing About visual style on mobile. */
+@media(max-width:767px) {
+  .about-page .clients-intro .section-title {
+    font-family: var(--tl-ff-heading);
+    font-weight: 400;
+    font-synthesis: none;
+    font-size: clamp(21px, 6.5vw, 30px);
+  }
+
+  .about-page .clients-intro .section-title span {
+    display: inline;
+    white-space: nowrap;
+  }
+
+  .about-page .outlook-image-label {
+    display: block;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .about-page .outlook-image-label br {
+    display: block;
+  }
+
+  .about-page .outlook-image-label strong {
+    display: block;
+    font-family: var(--tl-ff-heading);
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 1.25;
+  }
+
+  .about-page .about-profile-copy p,
+  .about-page .outlook-philosophy p {
+    hyphens: none;
+  }
+
+  .about-page .about-profile-copy,
+  .about-page .client-group {
+    border-radius: 22px;
+  }
+
+  .about-page .outlook-image {
+    border-radius: 24px 80px 24px 24px;
+  }
+}
+
+.about-page .development-insights .insight-topics {
+  gap: 8px 12px;
+}
+
+.about-page .development-insights .insight-topics li {
+  gap: 8px;
+}
+
+/* Avoid stretched spaces in narrow mobile paragraphs. */
+@media(max-width:767px) {
+
+  .about-page .about-profile-copy p,
+  .about-page .outlook-philosophy p {
+    text-align: left;
+    text-align-last: auto;
+    word-spacing: normal;
+    letter-spacing: normal;
+  }
+}
