@@ -76,6 +76,7 @@
     }
 
     // Filter out cloned slides from Swiper's loop mode
+
     const originalItems = Array.from(items).filter(
       (item) =>
         !item.classList.contains("swiper-slide-duplicate") &&
